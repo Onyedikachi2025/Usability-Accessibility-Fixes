@@ -28,7 +28,7 @@
     </div>
   </nav>
 
-  <main id="main-content" class="main-content" role="main">
+  <main id="main-content" class="main-content" role="form">
     <div class="wrapper">
       <div class="content-with-sidebar">
         <article>
@@ -42,16 +42,17 @@
             <form id="signup" aria-labelledby="form-heading">
               <h3 id="form-heading">Create your account</h3>
               <div class="form-group">
-                <input type="text" id="name" name="name" required autocomplete="name">
+               <!-- Added a PlaceHolder so people know what each section fills -->
+                <input type="text" id="name" name="name" placeholder="Full Name" autocomplete="name">
               </div>
               <div class="form-group">
-                <input type="text" id="sid" name="sid" required autocomplete="username">
+                <input type="text" id="sid" name="sid" placeholder="Username" required autocomplete="username">
               </div>
               <div class="form-group">
-                <input type="email" id="email" name="email" required autocomplete="email">
+                <input type="email" id="email" name="email" placeholder="Email "required autocomplete="email">
               </div>
               <div class="form-group">
-                <input type="text" id="course" name="course">
+                <input type="text" id="course" placeholder="Course Subject" name="course">
               </div>
               <div class="form-group">
                 <select id="year" name="year">
@@ -119,11 +120,11 @@
         <aside class="sidebar" aria-labelledby="quicklinks-heading">
           <h3 id="quicklinks-heading">Quick links</h3>
           <ul>
-            <li>Your timetable</li>
-            <li>Events & societies</li>
-            <li>Profile & settings</li>
-            <li>Student support</li>
-            <li>Library</li>
+            <li><a href="timetable.html" >Your timetable</a></li>
+            <li><a href=events.html>Events & societies</a></li>
+            <li><a href=profile.html>Profile & settings</a></li>
+            <li><a href=events.html>Student support</a></li>
+            <li><a href=events.html>Library</a></li>
           </ul>
         </aside>
       </div>
